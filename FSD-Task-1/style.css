@@ -1,0 +1,50 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.container {
+    background-color: orange;
+    width: 450px;
+    padding: 25px;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.row label {
+    width: 130px;
+    font-weight: bold;
+}
+
+.row input,
+.row select {
+    width: 230px;
+    padding: 6px;
+}
+
+.gender {
+    margin-left: 130px;
+    margin-bottom: 15px;
+}
+
+.gender label {
+    font-weight: normal;
+}
+
+button {
+    padding: 8px 20px;
+    font-size: 15px;
+    margin-left: 130px;
+}
